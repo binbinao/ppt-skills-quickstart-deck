@@ -3,7 +3,7 @@ type: cards
 title: deck-package 把交付物和证据放在一起
 claim: 交付不是只交 PPTX，而是交可核验的摘要、产物与风险
 columns: 3
-notes: /deck-package 把交付整理成一份别人能独立复核的包：左边是 dist 下的 pptx、pdf、逐页 PNG 与 handout，附一段摘要说明受众、页数与用法；中间是 check 与 render 的结果、逐页目检结论、素材来源与授权；右边写清哪些没验证、有哪些已知限制，以及哪些改进已经沉淀回检查规则、模板或 HANDOUT。目标不是显得完整，而是让没参与构建的人照着文件就能复核。
+notes: deck-package 把交付整理成一份别人能独立复核的包：左边是 dist 下的 pptx、pdf、逐页 PNG 与 handout，附一段摘要说明受众、页数与用法；中间是 check 与 render 的结果、逐页目检结论、素材来源与授权；右边写清哪些没验证、有哪些已知限制，以及哪些改进已经沉淀回检查规则、模板或 HANDOUT。目标不是显得完整，而是让没参与构建的人照着文件就能复核。
 ---
 ## 交付物
 - dist 下成套的 pptx、pdf、逐页 PNG 与 handout，文件命名、目录结构与页脚信息保持一致

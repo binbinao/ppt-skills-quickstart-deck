@@ -1,20 +1,20 @@
 ## 摘要
 
-30 页，35 分钟，6 章：准备 2，入门 4，工作区 6，主流程 11，高级与参考 4，练习与收尾 3。叙事弧线：为什么学 → 装什么 → 在哪里做 → 怎么做 → 遇到分支去哪 → 动手并带走检查清单。
+32 页，37 分钟，6 章：准备 2，入门 4，工作区 6，主流程 11，高级与参考 6，练习与收尾 3。叙事弧线：为什么学 → 装什么 → 在哪里做 → 怎么做 → 遇到分支去哪 → 动手并带走检查清单。
 
 - 第 1 章（01 到 02）：结论先行，展示 12 页 showcase 成品。
 - 第 2 章（03 到 06）：安装 deckkit，接入 skills，区分 User-invoked 与 Model-invoked。
 - 第 3 章（07 到 12）：初始化工作区，运行模板 demo，讲解状态文件与产物边界，核对首次 render 产物。
 - 第 4 章（13 到 23）：主流程地图、访谈、spec、设计、拆票、构建、claim-first、check、render、review、package。
-- 第 5 章（24 到 27）：15 种 slide 类型、入口匝道、三个常见坑、环境排错表。
-- 第 6 章（28 到 30）：45 分钟练习路线、检查清单、收尾行动。
+- 第 5 章（24 到 29）：15 种 slide 类型、入口匝道、deck 桶 22 个 skills、productivity 与 misc 10 个 skills、小 deck 裁剪边界、环境排错表。
+- 第 6 章（30 到 32）：45 分钟练习路线、检查清单、收尾行动。
 
 ## 证据
 
 - **Before:** 初始工作区模板 `cb21202`
-  **After:** `dist/png/slide-01.png` 到 `dist/png/slide-30.png`，总览 `.scratch/onboarding/evidence/final-contact-sheet.png`
+  **After:** `dist/png/slide-01.png` 到 `dist/png/slide-32.png`，总览 `.scratch/onboarding/evidence/final-contact-sheet.png`
 - **检查:** `deckkit check . --json` 输出 `{"ok": true, "errors": 0, "warnings": 0, "issues": []}`；已逐页目检最终 PNG，并用修订页联系表核对版式。
-- **交付物:** `dist/ppt-skills-quickstart.pptx`、`dist/ppt-skills-quickstart.pdf`、`dist/png/`、30 页 speaker notes、`HANDOUT.md`、`.scratch/onboarding/spec.md` 与逐页 tickets。
+- **交付物:** `dist/ppt-skills-quickstart.pptx`、`dist/ppt-skills-quickstart.pdf`、`dist/png/`、32 页 speaker notes、`HANDOUT.md`、`.scratch/onboarding/spec.md` 与逐页 tickets。
 - **HANDOUT 验证:** 在干净目录 `/tmp/handout-replay/my-first-deck` 按 HANDOUT 步骤重放，check 返回 0 个 warning，build 与 render 均产出三页文件。
 
 ## 交付风险

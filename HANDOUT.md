@@ -1,6 +1,6 @@
 # 45 分钟动手练习：做出你的第一份 3 页 deck
 
-配套讲稿：`slides/` 下的 30 页教学 deck。本练习只依赖 `ppt-skills` 仓库与 `deckkit`，不需要修改 deckkit 源码，也不需要预先准备素材。
+配套讲稿：`slides/` 下的 32 页教学 deck。本练习只依赖 `ppt-skills` 仓库与 `deckkit`，不需要修改 deckkit 源码，也不需要预先准备素材。
 
 完成标准：你有一个名为 `my-first-deck` 的工作区，`deckkit check .` 输出 0 error 0 warning，`deckkit render .` 生成 PDF 与三张 PNG，并且你逐页看过 PNG。
 
@@ -181,3 +181,4 @@ ls dist dist/png
 - 想换配色或字体，只改 `theme.yaml`，不要改 slide 文件里的坐标。
 - 想看更多版式与真实工作区，打开仓库的 `examples/showcase-deck/`。
 - 想定位检查规则，运行 `deckkit check --json`，按错误码回到对应页面修改。
+- 不知道下一步用哪个 skill，直接调用 `/ask-deck`，它按问题把流程路由到合适的 skill。

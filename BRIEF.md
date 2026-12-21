@@ -2,7 +2,7 @@
 
 ## 一句话
 
-帮助第一次接触 ppt-skills 的开发者在 35 分钟内，从空目录走到第一份可检查、可渲染、可交付的 PPT，并知道每一步留下什么文件。
+帮助第一次接触 ppt-skills 的开发者在 37 分钟内，从空目录走到第一份可检查、可渲染、可交付的 PPT，并知道每一步留下什么文件。
 
 ## 受众
 
@@ -12,8 +12,8 @@
 
 ## 场合与形式
 
-- 自学教程，35 分钟通读，配套 45 分钟动手练习。
-- 交付 30 页 slide、PPTX、PDF、PNG 预览与 `HANDOUT.md`。
+- 自学教程，37 分钟通读，配套 45 分钟动手练习。
+- 交付 32 页 slide、PPTX、PDF、PNG 预览与 `HANDOUT.md`。
 
 ## 必须覆盖
 
@@ -23,6 +23,7 @@
 4. 完整主流程：`/grill-with-brief`、`/to-deck-spec`、`/design-deck`、`/to-slide-tickets`、`/build-deck`、`/claim-first`、`/deck-review`、`/deck-package`。
 5. 常见错误码、入口匝道与可裁剪的流程边界。
 6. 45 分钟动手练习与完成检查表。
+7. 32 个 skills 的完整目录与 `/ask-deck` 路由，含 `productivity` 与 `misc` 桶的按需定位。
 
 ## 明确不覆盖
 
@@ -34,7 +35,7 @@
 
 - 读者按 `HANDOUT.md` 能从空目录复现一份通过检查的 3 页小 deck。
 - 读者能说出每个阶段留下什么文件，以及遇到失败时该看错误码还是换入口匝道。
-- deck 本身 `deckkit check` 为 0 error 0 warning，总时长不超过 35 分钟，页数不超过 36，全部 PNG 目检通过。
+- deck 本身 `deckkit check` 为 0 error 0 warning，总时长不超过 37 分钟，页数不超过 36，全部 PNG 目检通过。
 
 ## 约束
 

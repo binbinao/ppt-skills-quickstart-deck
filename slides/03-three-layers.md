@@ -11,7 +11,7 @@ notes: 三层各管一件事。Skills 是决策层：32 个 skills 里 18 个 us
 
 ## deckkit 工具层
 - init 生成工作区模板，check 检查缺 claim、溢出、占位符与低对比度并给出错误码
-- build 在检查通过后生成 dist/ppt-skills-quickstart.pptx，render 再输出 PDF 与逐页 PNG
+- build 在检查通过后生成 dist/<name>.pptx，render 再输出 PDF 与逐页 PNG
 
 ## Workspace 状态层
 - 人写的状态：BRIEF.md、GLOSSARY.md、DESIGN.md、theme.yaml、slides/*.md 与 .scratch/ 下的 spec、tickets

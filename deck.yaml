@@ -1,7 +1,7 @@
 name: ppt-skills-quickstart
 title: 第一次用 ppt-skills：从 0 到交付第一份 PPT
 author: PPT Skills · 入门教程
-duration_min: 35
+duration_min: 37
 max_slides: 36
 require_notes: true
 output_dir: dist

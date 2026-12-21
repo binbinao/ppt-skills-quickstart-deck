@@ -1,0 +1,41 @@
+slide_size:
+  width: 13.333
+  height: 7.5
+
+layout:
+  margin_x: 0.7
+  gap: 0.5
+  card_gap: 0.35
+  card_padding: 0.3
+  card_radius: 0.12
+
+colors:
+  background: "#FBF8F3"
+  surface: "#F1E9DD"
+  border: "#E2D9CC"
+  text: "#1C1917"
+  muted: "#57534E"
+  accent: "#B45309"
+  on_accent: "#FFFFFF"
+  series:
+    - "#B45309"
+    - "#0F766E"
+    - "#4338CA"
+    - "#BE123C"
+    - "#475569"
+
+fonts:
+  heading: "Songti SC"
+  body: "Hiragino Sans GB"
+
+sizes:
+  title: 32
+  subtitle: 18
+  section: 44
+  statement: 32
+  label: 24
+  body: 18
+  column: 16
+  table: 14
+  small: 12
+  metric: 64

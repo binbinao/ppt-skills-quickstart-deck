@@ -1,0 +1,4 @@
+✓ 已生成 /Users/jiduobin/Documents/Github/ppt-skills-quickstart-deck/.scratch/onboarding/evidence/demo-run/dist/sample-deck.pptx
+  /Users/jiduobin/Documents/Github/ppt-skills-quickstart-deck/.scratch/onboarding/evidence/demo-run/dist/png/slide-1.png
+  /Users/jiduobin/Documents/Github/ppt-skills-quickstart-deck/.scratch/onboarding/evidence/demo-run/dist/png/slide-2.png
+  /Users/jiduobin/Documents/Github/ppt-skills-quickstart-deck/.scratch/onboarding/evidence/demo-run/dist/png/slide-3.png

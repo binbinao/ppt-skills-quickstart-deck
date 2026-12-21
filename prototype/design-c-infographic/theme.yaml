@@ -1,0 +1,41 @@
+slide_size:
+  width: 13.333
+  height: 7.5
+
+layout:
+  margin_x: 0.8
+  gap: 0.55
+  card_gap: 0.4
+  card_padding: 0.32
+  card_radius: 0.18
+
+colors:
+  background: "#FFFFFF"
+  surface: "#F1F5F9"
+  border: "#CBD5E1"
+  text: "#0F172A"
+  muted: "#475569"
+  accent: "#1D4ED8"
+  on_accent: "#FFFFFF"
+  series:
+    - "#1D4ED8"
+    - "#0E7490"
+    - "#7C3AED"
+    - "#C2410C"
+    - "#64748B"
+
+fonts:
+  heading: "PingFang SC"
+  body: "Hiragino Sans GB"
+
+sizes:
+  title: 34
+  subtitle: 18
+  section: 44
+  statement: 34
+  label: 24
+  body: 20
+  column: 16
+  table: 15
+  small: 12
+  metric: 72

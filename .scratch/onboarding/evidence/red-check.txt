@@ -1,0 +1,4 @@
+ERROR [too-many-bullets] (slides/02-metrics.md): 列表项 7 条，超过上限 6
+WARN [short-bullet] (slides/02-metrics.md): 要点宽度估算 5.0，短于 min_bullet_chars=12：第二条要点
+✗ 检查失败：1 个 error，1 个 warning
+exit=1
